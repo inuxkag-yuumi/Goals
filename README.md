@@ -1,7 +1,15 @@
 # Goals
-My Goals
-1 - I would like to code in Typescript, React and Javascript
-2 - I would like to participate in a hackathon
-3 - I would like to become a software engineer
-4 - I would like to create a mobile app on Android
-5 - I would like to create a web app
+## My Short-term Goals
+1. Participate in hackathon
+2. Code web app
+## My Long-term Goals
+1. Become software engineer
+2. Get into ITP/Complete ITP
+3. Complete one Google course
+4. Code a mobile app on Android
+### Programming Languages I'd like to know
+* Javascript
+* Markdown
+* React
+* Typescript
+* Java
